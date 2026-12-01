@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Register Form</title>
+    </head>
+
+    <body>
+        <h2>STUDENT REGISTER FORM</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Student Information</legend>
+
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="fullName" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="birth-date">Date of Birth</label>
+                <input type="date" id="birth-date" name="birthDate" required>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label>
+                        <input type="radio" name="gender" value="male" required>
+                        Male
+                    </label>
+                    <label>
+                        <input type="radio" name="gender" value="female">
+                        Female
+                    </label>
+                    
+                </fieldset>
+
+                <label for="course">Course</label>
+                <select id="course" name="course" required>
+                    <option value="">Select a course</option>
+                    <option value="web-design">Web Design</option>
+                    <option value="computer-science">Computer Science</option>
+                    <option value="information-technology">Information Technology</option>
+                    <option value="graphic-design">Graphic Design</option>
+                </select>
+
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="4" required></textarea>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" minlength="8" required>
+
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" name="confirmPassword" minlength="8" required>
+            </fieldset>
+
+            <label>
+                <input type="checkbox" name="terms" required>
+                I agree to the terms and conditions
+            </label>
+
+            <div>
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
+            </div>
+        </form>
+    </body>
+</html>
