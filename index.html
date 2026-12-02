@@ -3,68 +3,53 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
         <title>Student Register Form</title>
     </head>
 
     <body>
+
         <h2>STUDENT REGISTER FORM</h2>
+
+
         <form action="#" method="post">
+
+            <label for="Firstname">First Name</label>
+            <input id="Firstname" type="text" name="firstName" placeholder="John" minlength="4" maxlength="10" required>
+
+            <label for="Lastname">Last Name</label>
+            <input id="Lastname" type="text" name="lastName" placeholder="Dooe" minlength="4" maxlength="10" required>
+
+            <label for="Nickname">Nickname</label>
+            <input id="Nickname" type="text" name="nickname" placeholder="Dojo" required>
+
             <fieldset>
-                <legend>Student Information</legend>
-
-                <label for="full-name">Full Name</label>
-                <input type="text" id="full-name" name="fullName" required>
-
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" required>
-
-                <label for="phone">Phone Number</label>
-                <input type="tel" id="phone" name="phone" required>
-
-                <label for="birth-date">Date of Birth</label>
-                <input type="date" id="birth-date" name="birthDate" required>
-
-                <fieldset>
-                    <legend>Gender</legend>
-                    <label>
-                        <input type="radio" name="gender" value="male" required>
-                        Male
-                    </label>
-                    <label>
-                        <input type="radio" name="gender" value="female">
-                        Female
-                    </label>
-                    
-                </fieldset>
-
-                <label for="course">Course</label>
-                <select id="course" name="course" required>
-                    <option value="">Select a course</option>
-                    <option value="web-design">Web Design</option>
-                    <option value="computer-science">Computer Science</option>
-                    <option value="information-technology">Information Technology</option>
-                    <option value="graphic-design">Graphic Design</option>
-                </select>
-
-                <label for="address">Address</label>
-                <textarea id="address" name="address" rows="4" required></textarea>
-
-                <label for="password">Password</label>
-                <input type="password" id="password" name="password" minlength="8" required>
-
-                <label for="confirm-password">Confirm Password</label>
-                <input type="password" id="confirm-password" name="confirmPassword" minlength="8" required>
+                <legend>Gender</legend>
+                <label><input type="radio" name="gender" value="male" required> Male</label>
+                <label><input type="radio" name="gender" value="female" required> Female</label>
             </fieldset>
 
-            <label>
-                <input type="checkbox" name="terms" required>
-                I agree to the terms and conditions
-            </label>
+        
+            <label for="Major">Major</label>
+            <select id="Major" name="major" required>
+                <option value="">Select Major</option>
+                <option value="Computer Science and Engineering">Computer Science</option>
+                <option value="Fintech">Fintech</option>
+                <option value="Business IT">Business IT</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Accounting">Accounting</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Business and Finance">Business and Finance</option>
+                <option value="International Relation">International Relation</option>
+            </select>
 
+            <label for="Email">Email</label>
+            <input id="Email" type="email" name="email" placeholder="john_doe1234@gmail.com" required>
             <div>
-                <button type="submit">Register</button>
-                <button type="reset">Clear</button>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
             </div>
+            
         </form>
     </body>
 </html>
