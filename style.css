@@ -1,0 +1,82 @@
+*{
+                box-sizing: border-box;
+            }
+            html{
+                background: #F6D2DE;
+            }
+            body{
+                width: min(820px, 100%);
+                margin: 0 auto;
+                min-height: 100vh;
+                background: #CCE7B0;
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-template-rows: auto minmax(0, 1fr) auto;
+                align-items: stretch;
+                gap: 16px;
+                padding: 28px 20px 40px;
+                font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: 20px;
+            }
+
+            h2{
+                grid-column: 1 / -1;
+                text-align: center;
+                font-size: 2rem;
+                color: #0A0A0A;
+            }
+            form{
+                grid-column: 1 / -1;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                width: min(100%, 500px);
+                margin: 0 auto;
+            }
+            form > input{
+                width: 100%;
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: 20px;
+                padding: 10px;
+                border: 3px solid #DF7A9A;
+                border-radius: 6px;
+            }
+            form > select{
+                width: 100%;
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: 20px;
+                padding: 10px;
+                background: #ffffff;
+                border: 3px solid #DF7A9A;
+                border-radius: 6px;
+            }
+            fieldset{
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                margin: 8px 0;
+                border: 3px solid #DF7A9A;
+                background: #ffffff;
+            }
+            form > div{
+                display: flex;
+                gap: 12px;
+                justify-content: space-between;
+            }
+            button{
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: 20px;
+                padding: 12px 24px;
+                border: 3px solid #DF7A9A;
+                border-radius: 12px;
+                cursor: pointer;
+            }
+
+            @media (max-width: 700px) {
+            body {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                align-content: start;
+            }
+        }
+        
