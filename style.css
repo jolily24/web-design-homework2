@@ -2,13 +2,13 @@
                 box-sizing: border-box;
             }
             html{
-                background: #F6D2DE;
+                background: #2F4D69;
             }
             body{
                 width: min(820px, 100%);
                 margin: 0 auto;
                 min-height: 100vh;
-                background: #CCE7B0;
+                background: #E4F2FD;
                 display: grid;
                 grid-template-columns: repeat(2, minmax(0, 1fr));
                 grid-template-rows: auto minmax(0, 1fr) auto;
@@ -38,7 +38,7 @@
                 font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
                 font-size: 20px;
                 padding: 10px;
-                border: 3px solid #DF7A9A;
+                border: 3px solid #01587A;
                 border-radius: 6px;
             }
             form > select{
@@ -47,7 +47,7 @@
                 font-size: 20px;
                 padding: 10px;
                 background: #ffffff;
-                border: 3px solid #DF7A9A;
+                border: 3px solid #01587A;
                 border-radius: 6px;
             }
             fieldset{
@@ -55,7 +55,7 @@
                 flex-direction: column;
                 gap: 8px;
                 margin: 8px 0;
-                border: 3px solid #DF7A9A;
+                border: 3px solid #01587A;
                 background: #ffffff;
             }
             form > div{
@@ -67,7 +67,7 @@
                 font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
                 font-size: 20px;
                 padding: 12px 24px;
-                border: 3px solid #DF7A9A;
+                border: 3px solid #01587A;
                 border-radius: 12px;
                 cursor: pointer;
             }
